@@ -6,54 +6,105 @@
 <title>Yijia Cao | 曹亦佳</title>
 <meta name="description" content="Yijia Cao, Schwarzman Scholar at Tsinghua University. Research in AI security, trustworthy machine learning and human–AI interaction.">
 <style>
-body{margin:48px auto;padding:0 24px;max-width:810px;font:16px/1.52 Arial,Helvetica,sans-serif;color:#222;background:white}
-header{display:grid;grid-template-columns:1fr 186px;align-items:center;gap:35px}
-img{width:100%;height:auto}
-h1{font-size:31px;line-height:1.2;margin:0 0 13px}h1 span{font:normal 22px serif;margin-left:7px}
-h2{font-size:21px;margin:29px 0 13px;padding-bottom:3px;border-bottom:1px solid #ccc}
-p{margin:10px 0}a{color:#064f9b;text-decoration:none}a:hover,a:focus{text-decoration:underline}
-ul{padding-left:21px}li{margin:5px 0}article{margin:0 0 17px}
-small{font-size:14px;color:#555}
-@media(max-width:620px){body{margin:26px auto;padding:0 18px;font-size:15px}header{display:block}img{float:right;width:106px;margin:0 0 12px 14px}h1{font-size:25px}h1 span{font-size:17px;display:inline-block;margin:4px 0}h2{clear:both}a{overflow-wrap:anywhere}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;color:#464b4e;font:18px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a{color:#207d93;text-underline-offset:3px}a:hover{color:#105569}a:focus-visible{outline:2px solid #21839b;outline-offset:4px}
+.wrap{width:min(92%,1240px);margin:0 auto}
+header{border-bottom:1px solid #eee}
+nav{display:flex;gap:36px;align-items:center;min-height:69px}
+nav a,aside a,footer a{text-decoration:none;color:inherit}
+nav a{color:#646a70;padding:6px 0;border-bottom:2px solid transparent}
+nav a:first-child{font-weight:700;margin-right:48px}
+nav a:hover,nav a[aria-current]{color:#343b40;border-color:#78bcca}
+.layout{display:grid;grid-template-columns:21% minmax(0,775px);padding:38px 0 90px;flex:1;align-items:start}
+aside{font-size:14px;padding-right:18px}
+img{display:block;border-radius:50%;width:min(175px,95%);padding:5px;border:1px solid #eee;height:auto}
+h1{font-size:18px;margin:8px 0 5px}aside p{margin:0 0 15px}
+.contacts a{display:flex;align-items:center;gap:10px;width:fit-content;padding:5px 0}
+.contacts a:hover,footer a:hover{text-decoration:underline}
+svg{width:15px;height:15px;stroke:currentColor;stroke-width:2;fill:none;stroke-linejoin:round}
+main{min-width:0;overflow-wrap:anywhere}
+section{scroll-margin-top:100vh}
+section:not(#home){display:none}
+section:target:not(#home){display:block}
+section:target~#home{display:none}
+#home{font-size:20px}main p,article{margin:0 0 1.35em}
+h2{font-size:26px;line-height:1.3;margin:0 0 22px}article+h2{margin-top:38px}
+ul{padding:0;list-style:none;margin:0}li{display:grid;grid-template-columns:115px 1fr;padding:9px 0;border-bottom:1px solid #eee}time{color:#6a7277;font-size:.9em}
+footer{background:#f3f4f4;border-top:1px solid #dadede;font-size:14px;color:#656e73;padding:26px 0}
+@media(max-width:970px){.layout{grid-template-columns:24% 1fr}#home{font-size:18px}nav{gap:24px}nav a:first-child{margin-right:20px}}
+@media(max-width:740px){.wrap{width:90%}nav{gap:0;justify-content:space-between;flex-wrap:wrap;padding:10px 0;font-size:15px}nav a:first-child{width:100%;margin:0;font-size:18px;border:0}.layout{display:block;padding:24px 0 40px}aside{display:grid;grid-template-columns:95px 1fr;gap:12px 16px;align-items:center;padding:0 0 20px;margin-bottom:24px;border-bottom:1px solid #eee}h1,aside p{margin:0}img{width:95px;padding:3px}.contacts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px}.contacts a{gap:5px}#home,main{font-size:17px}h2{font-size:23px}li{grid-template-columns:90px 1fr}time{font-size:14px}}
 </style>
 </head>
 <body>
-<header>
-<img style="grid-column:2;grid-row:1" width="1024" height="1024" src="yijia-cao.webp" alt="Yijia Cao">
-<div style="grid-column:1;grid-row:1">
-<h1>Yijia Cao <span lang="zh">曹亦佳</span></h1>
-<p>I’m a <a href="https://www.schwarzmanscholars.org/">Schwarzman Scholar</a> pursuing a Master of Global Affairs at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>. I received my B.S. in Computer Science from <a href="https://shanghai.nyu.edu/page/who-we-are">NYU Shanghai</a>, with minors in Mathematics and Cybersecurity.</p>
-<p>I study <b>AI security and human–AI interaction</b>. I’m interested in how people verify AI-generated code and scientific claims, and how we can design tools that make errors easier to detect.</p>
-<p>I am an award-winning composer and pianist, with works played by members of Shanghai Philharmonic Orchestra. My NYU Shanghai Senior Profile, <a href="https://shanghai.nyu.edu/stories/cao-yijia-26-pursuing-curiosity-over-certainty">Pursuing Curiosity Over Certainty</a>, drew a record number of views for the series and was shared over 1,000 times across platforms.</p>
-<p><a href="mailto:caoyijia@nyu.edu">Email</a> &nbsp;/&nbsp; <a href="https://github.com/IrinaCtf">GitHub</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/yijia-cao/">LinkedIn</a> &nbsp;/&nbsp; <a href="https://www.schwarzmanscholars.org/scholars/?y=2027#yijia-cao">Schwarzman Bio</a></p>
-</div>
-</header>
+<header><nav class="wrap" aria-label="Main navigation">
+<a href="#home" aria-label="Yijia Cao, home">Yijia Cao</a>
+<a href="#publications">Publications</a>
+<a href="#research">Research</a>
+<a href="#awards">Awards</a>
+<a href="#misc">Misc.</a>
+</nav></header>
+<div class="wrap layout">
+<aside>
+<img src="yijia-cao.webp" width="1024" height="1024" alt="Yijia Cao">
+<div><h1>Yijia Cao <span lang="zh">曹亦佳</span></h1>
+<p>Schwarzman Scholar<br>Tsinghua University</p></div>
+<div class="contacts"><a href="mailto:caoyijia@nyu.edu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 4h20v16H2zm0 1 10 8 10-8"/></svg>Email</a>
+<a href="https://github.com/IrinaCtf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 21v-4c-6 1-6-4-8-4m14 8v-5c6-1 8-6 5-11V1l-5 2H9L4 1v4q-5 9 5 11"/></svg>GitHub</a>
+<a href="https://www.linkedin.com/in/yijia-cao/"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="2" fill="#1676a2" stroke="none"/><text x="5" y="18" fill="white" stroke="none" font-size="16" font-weight="bold">in</text></svg>LinkedIn</a></div>
+</aside>
 <main>
+<section id="publications">
 <h2>Publications</h2>
 <article><strong><a href="https://arxiv.org/abs/2606.31683">Histogram-constrained Image Generation</a></strong><br>
 Haoming Liu, Yuanhe Guo, <b>Yijia Cao</b>, Shenji Wan, Hongyi Wen<br>
 <em>European Conference on Computer Vision (ECCV)</em>, 2026. <a href="https://arxiv.org/pdf/2606.31683">[PDF]</a></article>
 <h2>Manuscripts</h2>
 <article><strong>Enough for What? Early-Career Researchers’ Verification of AI-Assisted Research</strong><br>
-<b>Yijia Cao*</b>, Y. Zhao*, Z. He, X. Zhou, H. Wang, M. Chen, A. Cohan, H. Shen<br>
+Yilun Zhao*, <b>Yijia Cao*</b>, Z. He, X. Zhou, H. Wang, M. Chen, A. Cohan, H. Shen<br>
 <em>ACM FAccT 2027</em> · Invited to revise<br>
 <small>* Equal contribution</small></article>
-<h2>Recent Research</h2>
+</section>
+<section id="research"><h2>Recent Research</h2>
 <p><b>NYU Shanghai, <a href="https://hua-shen.org/src/lab.html">BiAlign Lab</a></b> (<a href="https://shanghai.nyu.edu/academics/faculty/directory/hua-shen">Prof. Hua Shen</a>). I led three studies on how researchers verify AI-generated work and developed a six-session undergraduate course, <em>Scientific Research with AI</em>.</p>
 <p><b>NYU Abu Dhabi, <a href="https://ebrain4everyone.com/">eBRAIN Lab</a></b> (<a href="https://nyuad.nyu.edu/en/academics/divisions/engineering/faculty/muhammad-shafique.html">Prof. Muhammad Shafique</a>). I co-developed VibeSec to assess the security of AI-generated code and designed a benchmark of 40 real-world and 135 synthetic applications.</p>
 <p><b>Carnegie Mellon University, <a href="https://feifang.info/research-2/">AI for Social Good Lab</a></b> (<a href="https://s3d.cmu.edu/people/core-faculty/fang-fei.html">Prof. Fei Fang</a>). I built a network simulator and trained a reinforcement learning agent to decide where to place decoy systems when defenders have limited information.</p>
-<h2>Honors &amp; Awards</h2>
+</section>
+<section id="awards"><h2>Honors &amp; Awards</h2>
 <ul>
-<li>2026 · Schwarzman Scholar, Tsinghua University</li>
-<li>2026 · ByteDance Inspiration Fellow, Schwarzman Scholars</li>
-<li>2026 · NYU Shanghai Provost’s Award</li>
-<li>2026 · Major Honors in Computer Science, NYU Shanghai</li>
-<li>2026 · Shanghai Municipal Outstanding Graduate</li>
-<li>2025 · Best Research Project, Applied Cryptography, NYU Tandon</li>
-<li>2023–2025 · Dean’s List, NYU Shanghai</li>
-<li>2022–2025 · NYU Shanghai Recognition Award</li>
-<li>2023–2024 · Leader in Action Award, NYU Shanghai</li>
-<li>2016 · First Prize, National Olympiad in Informatics in Provinces (NOIP)</li>
+<li><time>2026</time><span>Schwarzman Scholar, Tsinghua University</span></li>
+<li><time>2026</time><span>ByteDance Inspiration Fellow, Schwarzman Scholars</span></li>
+<li><time>2026</time><span>NYU Shanghai Provost’s Award</span></li>
+<li><time>2026</time><span>Major Honors in Computer Science, NYU Shanghai</span></li>
+<li><time>2026</time><span>Shanghai Municipal Outstanding Graduate</span></li>
+<li><time>2025</time><span>Best Research Project, Applied Cryptography, NYU Tandon</span></li>
+<li><time>2023–2025</time><span>Dean’s List, NYU Shanghai</span></li>
+<li><time>2022–2025</time><span>NYU Shanghai Recognition Award</span></li>
+<li><time>2024</time><span>Leader in Action Award, NYU Shanghai</span></li>
+<li><time>2016</time><span>First Prize, National Olympiad in Informatics in Provinces (NOIP)</span></li>
 </ul>
-</main>
+</section>
+<section id="misc"><h2>Misc.</h2>
+<p>I compose music and play the piano. Members of the Shanghai Philharmonic Orchestra have performed my work.</p>
+<p>At NYU Shanghai, I served as president of the literature club and played on the university tennis team.</p>
+<p><a href="https://shanghai.nyu.edu/stories/cao-yijia-26-pursuing-curiosity-over-certainty">Pursuing Curiosity Over Certainty</a> is NYU Shanghai’s profile of my time as an undergraduate.</p></section>
+<section id="home" aria-label="Biography">
+<p>I’m a <a href="https://www.schwarzmanscholars.org/">Schwarzman Scholar</a> pursuing a Master of Global Affairs at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>.</p>
+<p>Previously, I received my B.S. in Computer Science from <a href="https://shanghai.nyu.edu/page/who-we-are">NYU Shanghai</a>, with minors in Mathematics and Cybersecurity.</p>
+<p>I study <b>AI security and human–AI interaction</b>. I’m interested in how people verify AI-generated code and scientific claims, and how we can design tools that make errors easier to detect.</p>
+<p>I am an award-winning composer and pianist, with works played by members of Shanghai Philharmonic Orchestra. My NYU Shanghai Senior Profile, <a href="https://shanghai.nyu.edu/stories/cao-yijia-26-pursuing-curiosity-over-certainty">Pursuing Curiosity Over Certainty</a>, set a readership record for the series and received over 1,000 shares on NYU Shanghai’s official WeChat account. <a href="https://shanghai.nyu.edu/cn/stories/cao-yijia-26-pursuing-curiosity-over-certainty" lang="zh">[中文版]</a></p>
+</section>
+</main></div>
+<footer><div class="wrap">© 2026 Yijia Cao · <a href="mailto:caoyijia@nyu.edu">caoyijia@nyu.edu</a></div></footer>
+<script>
+function selectPage(){
+ const links=[...document.querySelectorAll('nav a')]
+ const active=links.find(a=>a.hash===location.hash)||links[0]
+ for(const a of links)a.removeAttribute('aria-current')
+ active.setAttribute('aria-current','page')
+ document.title=active===links[0]?'Yijia Cao | 曹亦佳':active.textContent+' | Yijia Cao'
+}
+window.addEventListener('hashchange',selectPage)
+selectPage()
+</script>
 </body></html>
