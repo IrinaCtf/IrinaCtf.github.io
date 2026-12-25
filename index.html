@@ -44,6 +44,16 @@ footer{background:#f3f4f4;border-top:1px solid #dadede;font-size:14px;color:#656
 :is(#research,#teaching) ul{list-style:disc;padding-left:1.25em;margin-top:10px}
 :is(#research,#teaching) li{display:list-item;border:0;padding:0;margin:5px 0}
 :is(#research,#teaching) article+article{border-top:1px solid #eee;padding-top:20px}
+#awards .award{position:relative;padding-right:36px;min-width:0}
+#awards .award a{font-size:14px;white-space:nowrap;margin-left:5px;text-decoration:none}
+#awards .award a:hover{text-decoration:underline}
+#awards summary{position:absolute;top:-3px;right:0;width:32px;height:32px;cursor:pointer;display:grid;place-items:center;border-radius:50%;color:#61747b;list-style:none}
+#awards summary::-webkit-details-marker{display:none}
+#awards summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg)}
+#awards details[open] summary::after{transform:translateY(2px) rotate(225deg)}
+#awards summary:hover,#awards summary:focus-visible{color:#105569;background:#edf5f6}
+#awards details p{font-size:15px;line-height:1.5;color:#56636a;margin:5px 0 3px}
+@media(max-width:540px){#awards li{grid-template-columns:1fr;gap:2px}#awards time{font-size:13px}}
 </style>
 </head>
 <body>
@@ -156,18 +166,30 @@ Yilun Zhao*, <b>Yijia Cao*</b>, Z. He, X. Zhou, H. Wang, M. Chen, A. Cohan, H. S
 </section>
 <section id="awards"><h2>Honors &amp; Awards</h2>
 <ul>
-<li><time>2026</time><span>Schwarzman Scholar, Tsinghua University</span></li>
-<li><time>2026</time><span>ByteDance Inspiration Fellow, Schwarzman Scholars</span></li>
-<li><time>2026</time><span>NYU Shanghai Provost’s Award</span></li>
-<li><time>2026</time><span>Major Honors in Computer Science, NYU Shanghai</span></li>
-<li><time>2026</time><span>Shanghai Municipal Outstanding Graduate</span></li>
-<li><time>2026</time><span>NYU Founders’ Day Award</span></li>
-<li><time>2026</time><span>NYU Shanghai Excellence Award</span></li>
-<li><time>2025</time><span>Best Research Project, Applied Cryptography, NYU Tandon</span></li>
-<li><time>2023–2025</time><span>Dean’s List, NYU Shanghai</span></li>
-<li><time>2022–2025</time><span>NYU Shanghai Recognition Award</span></li>
-<li><time>2024</time><span>Leader in Action Award, NYU Shanghai</span></li>
-<li><time>2016</time><span>First Prize, National Olympiad in Informatics in Provinces (NOIP)</span></li>
+<li><time>2026</time><div class="award"><span>Schwarzman Scholar, Tsinghua University</span> <a href="https://www.schwarzmanscholars.org/events-and-news/schwarzman-scholars-announces-its-eleventh-cohort-the-class-of-2026-2027/" aria-label="Cohort for Schwarzman Scholar, Tsinghua University">Cohort <span aria-hidden="true">↗</span></a>
+<details><summary aria-label="Details for Schwarzman Scholar, Tsinghua University"></summary><p>One of 150 scholars from 40 countries selected for a fully funded year of graduate study at Tsinghua University.</p></details></div></li>
+<li><time>2026</time><div class="award"><span>ByteDance Inspiration Fellow, Schwarzman Scholars</span>
+<details><summary aria-label="Details for ByteDance Inspiration Fellow, Schwarzman Scholars"></summary><p>Named fellowship within the Schwarzman Scholars program at Tsinghua University.</p></details></div></li>
+<li><time>2026</time><div class="award"><span>NYU Shanghai Provost’s Award</span> <a href="https://shanghai.nyu.edu/news/class-2026-shines-honors-and-awards-ceremony" aria-label="Article for NYU Shanghai Provost’s Award">Article <span aria-hidden="true">↗</span></a>
+<details><summary aria-label="Details for NYU Shanghai Provost’s Award"></summary><p>One of two recipients in the Class of 2026. The provost recognized my computer science research and community leadership.</p></details></div></li>
+<li><time>2026</time><div class="award"><span>Major Honors in Computer Science, NYU Shanghai</span> <a href="https://shanghai.nyu.edu/news/class-2026-shines-honors-and-awards-ceremony" aria-label="Criteria for Major Honors in Computer Science, NYU Shanghai">Criteria <span aria-hidden="true">↗</span></a>
+<details><summary aria-label="Details for Major Honors in Computer Science, NYU Shanghai"></summary><p>Completed the computer science honors track. Seven students in my graduating class earned this distinction in computer science.</p></details></div></li>
+<li><time>2026</time><div class="award"><span>Shanghai Municipal Outstanding Graduate</span>
+<details><summary aria-label="Details for Shanghai Municipal Outstanding Graduate"></summary><p>One of 14 NYU Shanghai students selected for this citywide graduation honor.</p></details></div></li>
+<li><time>2026</time><div class="award"><span>NYU Founders’ Day Award</span> <a href="https://bulletins.nyu.edu/nyu/student-services/honors-awards/" aria-label="Criteria for NYU Founders’ Day Award">Criteria <span aria-hidden="true">↗</span></a>
+<details><summary aria-label="Details for NYU Founders’ Day Award"></summary><p>NYU presents this award to top-ranking graduates designated as University Honors Scholars.</p></details></div></li>
+<li><time>2026</time><div class="award"><span>NYU Shanghai Excellence Award</span> <a href="https://shanghai.nyu.edu/news/class-2026-shines-honors-and-awards-ceremony" aria-label="Criteria for NYU Shanghai Excellence Award">Criteria <span aria-hidden="true">↗</span></a>
+<details><summary aria-label="Details for NYU Shanghai Excellence Award"></summary><p>Recognizes the top 20% of seniors by cumulative GPA over seven semesters.</p></details></div></li>
+<li><time>2025</time><div class="award"><span>Best Research Project, Applied Cryptography, NYU Tandon</span>
+<details><summary aria-label="Details for Best Research Project, Applied Cryptography, NYU Tandon"></summary><p>Recognized for a project on locating a single insertion in a file using a hashing algorithm.</p></details></div></li>
+<li><time>2023–2025</time><div class="award"><span>Dean’s List, NYU Shanghai</span> <a href="https://bulletins.nyu.edu/undergraduate/shanghai/academic-policies/" aria-label="Criteria for Dean’s List, NYU Shanghai">Criteria <span aria-hidden="true">↗</span></a>
+<details><summary aria-label="Details for Dean’s List, NYU Shanghai"></summary><p>Earned in three consecutive academic years. The annual honor requires a GPA of at least 3.65 across at least 28 graded credits.</p></details></div></li>
+<li><time>2022–2025</time><div class="award"><span>NYU Shanghai Recognition Award</span>
+<details><summary aria-label="Details for NYU Shanghai Recognition Award"></summary><p>Received a $5,000 award with a selection rate of approximately 3%.</p></details></div></li>
+<li><time>2024</time><div class="award"><span>Leader in Action Award, NYU Shanghai</span>
+<details><summary aria-label="Details for Leader in Action Award, NYU Shanghai"></summary><p>One of nine students recognized for leadership and service at NYU Shanghai.</p></details></div></li>
+<li><time>2016</time><div class="award"><span>First Prize, National Olympiad in Informatics in Provinces (NOIP)</span>
+<details><summary aria-label="Details for First Prize, National Olympiad in Informatics in Provinces (NOIP)"></summary><p>First prize in a competitive programming contest for secondary school students in China.</p></details></div></li>
 </ul>
 </section>
 <section id="misc"><h2>Misc.</h2>
